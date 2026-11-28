@@ -16,6 +16,12 @@ PDF page references follow the original 273-page book. The original book is **no
 
 These are simplified teaching models. Relative gas, dust, moisture, force and optical responses are not sensor calibration. Pulse waveforms are synthetic and do not provide medical measurements. There is no hardware connection.
 
+## Communication frames
+
+22 topics use explicit signal lines and a byte decoder. I2C shows SCL/SDA, START, repeated START, 7-bit addresses, R/W, ACK/NACK and STOP. SPI shows the actual device pin names, select/latch, clock, MOSI/MISO where present, and device-specific bit order. BMP280, BME280 and SSD1306 allow selecting I2C or SPI. TM1637, UART, Dallas 1-Wire, DHT, WS2812B, parallel LCD and TRIG/ECHO use their own framing.
+
+Select a byte to jump to its bits, or use previous/single step. The table shows hex and bits in transmission order. Device examples state the register, assumptions and initialization conditions; chip ID reads are not sensor measurements. Long single-wire pauses are shortened with //; phase duration is shown numerically. There is no hardware connection.
+
 ## GitHub Pages
 
 Publish the root of the `main` branch. No build step, API key or installation is needed. Keep `.nojekyll` next to `index.html`.
