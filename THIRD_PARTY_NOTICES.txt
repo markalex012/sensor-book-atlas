@@ -27,3 +27,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Additional schematics and pinouts: Texas Instruments LM35; KEC BC546/547/548; Kingbright BA/BC56; Analog Devices DS1307; Waveshare Hall Sensor, Micro SD Storage Board and OLED; SparkFun Thumb Joystick Breakout; Seeed Grove 4-Digit Display; Handson Technology I2C LCD Interface; Philips PCD8544. Each view links the exact source. Selected PDF figure regions are rendered without modifying the circuit. Reference designs are identified separately from the photographed board. Added labels on the LDR, TEMT6000 and Hall module photographs are website annotations; original photograph pixels are retained.

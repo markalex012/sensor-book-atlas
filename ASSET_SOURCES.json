@@ -155,6 +155,84 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-536",
+        "kind": "circuit",
+        "page": 36,
+        "note": {
+          "ru": "Схема модуля из книги: LDR и 10 kΩ образуют делитель, VR1 задаёт порог компаратора; AO и DO — разные выходы. На рисунке питание 5 V, расчёт модели выполнен для 3.3 V: в этой ориентации делителя AO уменьшается при росте света.",
+          "he": "סכמת המודול מהספר: LDR ו־10 kΩ יוצרים מחלק מתח, VR1 קובע את סף המשווה; AO ו־DO הם מוצאים שונים. בסכמה האספקה 5 V והמודל מחושב ב־3.3 V: בכיוון זה של המחלק AO יורד כאשר ההארה עולה.",
+          "en": "Book module schematic: LDR and 10 kΩ form a divider, VR1 sets the comparator threshold; AO and DO are different outputs. The drawing uses 5 V and the model uses 3.3 V: with this divider orientation AO falls as light increases."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-535",
+        "kind": "annotated",
+        "page": 36,
+        "note": {
+          "ru": "Оригинальная фотография модуля из книги с добавленными подписями. Группа контактов обозначена без утверждения порядка выводов; используйте маркировку платы.",
+          "he": "צילום המודול המקורי מהספר עם כיתובים שנוספו. קבוצת המגעים מסומנת ללא קביעת סדר פינים; יש לקרוא את סימוני הלוח.",
+          "en": "Original module photograph from the book with added labels. Header pins are identified as a group without asserting their order; read the board markings."
+        },
+        "sourceType": "book",
+        "url": null,
+        "annotations": [
+          {
+            "point": [
+              0.84,
+              0.13
+            ],
+            "side": "right",
+            "y": 85,
+            "label": {
+              "ru": "Фоторезистор LDR",
+              "he": "נגד תלוי אור LDR",
+              "en": "LDR photoresistor"
+            }
+          },
+          {
+            "point": [
+              0.62,
+              0.46
+            ],
+            "side": "right",
+            "y": 200,
+            "label": {
+              "ru": "Подстроечный резистор",
+              "he": "נגד כוונון",
+              "en": "Trim potentiometer"
+            }
+          },
+          {
+            "point": [
+              0.51,
+              0.35
+            ],
+            "side": "left",
+            "y": 140,
+            "label": {
+              "ru": "Компаратор",
+              "he": "משווה",
+              "en": "Comparator"
+            }
+          },
+          {
+            "point": [
+              0.17,
+              0.79
+            ],
+            "side": "left",
+            "y": 330,
+            "label": {
+              "ru": "Контакты питания и AO/DO",
+              "he": "מגעי אספקה ו־AO/DO",
+              "en": "Supply and AO/DO pins"
+            }
+          }
+        ]
       }
     },
     "temt6000": {
@@ -181,6 +259,59 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "parts": {
+        "asset": "book-549",
+        "kind": "annotated",
+        "page": 39,
+        "note": {
+          "ru": "Фототранзистор, нагрузочный резистор и контакты SIG/GND/VCC на модуле TEMT6000.",
+          "he": "פוטוטרנזיסטור, נגד עומס ומגעי SIG/GND/VCC במודול TEMT6000.",
+          "en": "Phototransistor, load resistor and SIG/GND/VCC pins on the TEMT6000 module."
+        },
+        "sourceType": "book",
+        "url": null,
+        "annotations": [
+          {
+            "point": [
+              0.7,
+              0.55
+            ],
+            "side": "right",
+            "y": 110,
+            "label": {
+              "ru": "Фототранзистор",
+              "he": "פוטוטרנזיסטור",
+              "en": "Phototransistor"
+            }
+          },
+          {
+            "point": [
+              0.7,
+              0.16
+            ],
+            "side": "right",
+            "y": 70,
+            "label": {
+              "ru": "Нагрузочный резистор",
+              "he": "נגד עומס",
+              "en": "Load resistor"
+            }
+          },
+          {
+            "point": [
+              0.12,
+              0.5
+            ],
+            "side": "left",
+            "y": 240,
+            "label": {
+              "ru": "SIG / GND / VCC",
+              "he": "SIG / GND / VCC",
+              "en": "SIG / GND / VCC"
+            }
+          }
+        ]
       }
     },
     "ir-obstacle": {
@@ -204,6 +335,18 @@
           "ru": "Электрическая схема компонента, а не физический разрез",
           "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
           "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-570",
+        "kind": "annotated",
+        "page": 42,
+        "note": {
+          "ru": "Излучатель ИК, приёмник, компаратор, подстроечный резистор, индикаторы и OUT/GND/VCC. Марка микросхемы зависит от версии платы.",
+          "he": "משדר ומקלט תת־אדום, משווה, נגד כוונון, נוריות ו־OUT/GND/VCC. דגם השבב תלוי בגרסת הלוח.",
+          "en": "IR emitter and receiver, comparator, trim potentiometer, indicator LEDs and OUT/GND/VCC. IC type depends on the board revision."
         },
         "sourceType": "book",
         "url": null
@@ -233,6 +376,18 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "wiring": {
+        "asset": "book-579",
+        "kind": "connection",
+        "page": 43,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "pir": {
@@ -256,6 +411,42 @@
           "ru": "Линза Френеля направляет зоны ИК-излучения на пироэлектрический элемент",
           "he": "עדשת פרנל ממקדת אזורי תת־אדום אל הרכיב הפירואלקטרי",
           "en": "Fresnel lens directs infrared detection zones to the pyroelectric element"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-624",
+        "kind": "connection",
+        "page": 52,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-601",
+        "kind": "annotated",
+        "page": 48,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-620",
+        "kind": "pinout",
+        "page": 51,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -285,6 +476,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-665",
+        "kind": "circuit",
+        "page": 59,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-650",
+        "kind": "annotated",
+        "page": 57,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-656",
+        "kind": "pinout",
+        "page": 58,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "mq3": {
@@ -308,6 +535,42 @@
           "ru": "Разрез нагреваемого чувствительного элемента MQ-3",
           "he": "חתך ברכיב החישה המחומם של MQ-3",
           "en": "Section of the heated MQ-3 sensing element"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-703",
+        "kind": "circuit",
+        "page": 66,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-693",
+        "kind": "annotated",
+        "page": 64,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-699",
+        "kind": "pinout",
+        "page": 65,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -337,6 +600,18 @@
         },
         "sourceType": "manufacturer",
         "url": "https://www.ti.com/product/LM35"
+      },
+      "pinout": {
+        "asset": "manufacturer-lm35-pinout.png",
+        "kind": "pinout",
+        "page": null,
+        "note": {
+          "ru": "Официальная распиновка корпусов LM35. Для TO-92 показан вид снизу; направление взгляда важно.",
+          "he": "סידור הפינים הרשמי של מארזי LM35. במארז TO-92 מוצג מבט מלמטה; כיוון המבט חשוב.",
+          "en": "Official LM35 package pinouts. TO-92 is shown from the bottom; the viewing direction matters."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.ti.com/lit/ds/symlink/lm35.pdf"
       }
     },
     "flame": {
@@ -389,6 +664,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-752",
+        "kind": "circuit",
+        "page": 77,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-742",
+        "kind": "annotated",
+        "page": 75,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-748",
+        "kind": "pinout",
+        "page": 76,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "soil": {
@@ -412,6 +723,30 @@
           "ru": "Электрическая схема компонента, а не физический разрез",
           "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
           "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-764",
+        "kind": "annotated",
+        "page": 80,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-769",
+        "kind": "pinout",
+        "page": 81,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -441,6 +776,18 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "parts": {
+        "asset": "book-783",
+        "kind": "annotated",
+        "page": 84,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "rain": {
@@ -464,6 +811,30 @@
           "ru": "Электрическая схема компонента, а не физический разрез",
           "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
           "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-804",
+        "kind": "annotated",
+        "page": 89,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-805",
+        "kind": "pinout",
+        "page": 89,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -493,6 +864,18 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-859",
+        "kind": "circuit",
+        "page": 104,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "flex": {
@@ -516,6 +899,18 @@
           "ru": "Подложка, проводящие чернила и сегментированный проводник",
           "he": "מצע, דיו מוליך ומוליך מקוטע",
           "en": "Substrate, conductive ink and segmented conductor"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-889",
+        "kind": "circuit",
+        "page": 109,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
         },
         "sourceType": "book",
         "url": null
@@ -545,6 +940,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-910",
+        "kind": "circuit",
+        "page": 113,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-909",
+        "kind": "annotated",
+        "page": 113,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-908",
+        "kind": "pinout",
+        "page": 113,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "hall49e": {
@@ -571,6 +1002,71 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "parts": {
+        "asset": "book-918",
+        "kind": "annotated",
+        "page": 115,
+        "note": {
+          "ru": "Детали именно синего модуля на фотографии: чувствительный элемент Холла, микросхема и контакты. Не переносите на него распиновку красного модуля A3144.",
+          "he": "חלקי המודול הכחול שבצילום: רכיב הול, שבב ומגעים. אין להעתיק אליו את סידור הפינים של מודול A3144 האדום.",
+          "en": "Parts of the pictured blue module: Hall sensing element, IC and pins. Do not transfer the red A3144 module pinout to it."
+        },
+        "sourceType": "book",
+        "url": null,
+        "annotations": [
+          {
+            "point": [
+              0.77,
+              0.17
+            ],
+            "side": "right",
+            "y": 80,
+            "label": {
+              "ru": "Элемент Холла",
+              "he": "רכיב הול",
+              "en": "Hall element"
+            }
+          },
+          {
+            "point": [
+              0.45,
+              0.41
+            ],
+            "side": "left",
+            "y": 150,
+            "label": {
+              "ru": "Микросхема модуля",
+              "he": "שבב המודול",
+              "en": "Module IC"
+            }
+          },
+          {
+            "point": [
+              0.18,
+              0.75
+            ],
+            "side": "left",
+            "y": 330,
+            "label": {
+              "ru": "Контактная колодка",
+              "he": "מחבר הפינים",
+              "en": "Pin header"
+            }
+          }
+        ]
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-hall-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Официальная схема Waveshare 49E + LM393 с AOUT/DOUT. Это документированный пример; порядок контактов этой платы нельзя переносить на синюю плату без сверки.",
+          "he": "סכמת Waveshare רשמית: 49E ו־LM393 עם AOUT/DOUT. זו דוגמה מתועדת; אין להעתיק את סדר הפינים ללוח הכחול ללא בדיקה.",
+          "en": "Official Waveshare 49E + LM393 circuit with AOUT/DOUT. A documented example; do not transfer this connector order to the blue board without checking."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://files.waveshare.com/upload/2/28/Hall-Sensor-Schematic.pdf"
       }
     },
     "ball-tilt": {
@@ -594,6 +1090,18 @@
           "ru": "Шарик внутри корпуса замыкает или размыкает контакты",
           "he": "כדור בתוך המארז סוגר או פותח את המגעים",
           "en": "A ball inside the housing closes or opens the contacts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-952",
+        "kind": "circuit",
+        "page": 122,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
         },
         "sourceType": "book",
         "url": null
@@ -623,6 +1131,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-970",
+        "kind": "circuit",
+        "page": 125,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-957",
+        "kind": "annotated",
+        "page": 123,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-969",
+        "kind": "pinout",
+        "page": 125,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "tcs3200": {
@@ -646,6 +1190,42 @@
           "ru": "Макрофотография чувствительного кристалла под прозрачной крышкой",
           "he": "צילום תקריב של שבב החישה מתחת למכסה השקוף",
           "en": "Macro photograph of the sensing die under its transparent cover"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-995",
+        "kind": "connection",
+        "page": 130,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-984",
+        "kind": "annotated",
+        "page": 128,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-994",
+        "kind": "pinout",
+        "page": 130,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -675,6 +1255,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "parts": {
+        "asset": "book-1001",
+        "kind": "annotated",
+        "page": 131,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1011",
+        "kind": "pinout",
+        "page": 133,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-joystick-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Схема SparkFun Thumb Joystick Breakout v12: VERT, HORZ, SEL. Это пример той же двухосевой конструкции, а не утверждение, что сфотографированная плата изготовлена SparkFun.",
+          "he": "סכמת SparkFun Thumb Joystick Breakout v12: ‏VERT, HORZ, SEL. זו דוגמה למבנה הדו־צירי, ולא זיהוי הלוח המצולם כלוח SparkFun.",
+          "en": "SparkFun Thumb Joystick Breakout v12 schematic: VERT, HORZ, SEL. A two-axis construction example, not a claim that the pictured board is made by SparkFun."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://cdn.sparkfun.com/datasheets/BreakoutBoards/Joystick-Breakout-v12b.pdf"
       }
     },
     "yl99": {
@@ -727,6 +1343,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "wiring": {
+        "asset": "book-1066",
+        "kind": "connection",
+        "page": 147,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1053",
+        "kind": "pinout",
+        "page": 144,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "max30100": {
@@ -750,6 +1390,42 @@
           "ru": "Функциональные узлы MAX30100; это блок-схема, не разрез корпуса.",
           "he": "יחידות MAX30100 בתרשים בלוקים, לא חתך פיזי.",
           "en": "MAX30100 functional blocks; a block diagram, not a physical cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-1091",
+        "kind": "circuit",
+        "page": 152,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1071",
+        "kind": "annotated",
+        "page": 148,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1087",
+        "kind": "pinout",
+        "page": 151,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -779,6 +1455,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "parts": {
+        "asset": "book-1100",
+        "kind": "annotated",
+        "page": 154,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1111",
+        "kind": "pinout",
+        "page": 156,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-rtc-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Типовая схема Analog Devices: DS1307, кварц, батарея и подтяжки SCL/SDA. Это схема включения микросхемы, а не полная схема платы Tiny RTC с EEPROM.",
+          "he": "סכמה טיפוסית של Analog Devices: ‏DS1307, גביש, סוללה ונגדי משיכה של SCL/SDA. זו סכמת השבב, ולא הסכמה המלאה של לוח Tiny RTC עם EEPROM.",
+          "en": "Analog Devices typical circuit: DS1307, crystal, battery and SCL/SDA pull-ups. The IC application circuit, not the complete Tiny RTC board with EEPROM."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.analog.com/en/products/ds1307.html"
       }
     },
     "bmp280": {
@@ -802,6 +1514,30 @@
           "ru": "Измерительный тракт BMP280: чувствительный элемент, АЦП и цифровой интерфейс.",
           "he": "מסלול המדידה של BMP280: אלמנט חישה, ADC וממשק ספרתי.",
           "en": "BMP280 measurement chain: sensing element, ADC and digital interface."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1134",
+        "kind": "pinout",
+        "page": 161,
+        "note": {
+          "ru": "Пример шестиконтактного модуля семейства BMP280/BME280: VCC, GND, SCL, SDA, CSB, SDO. Проверьте подписи своей платы.",
+          "he": "דוגמת מודול בעל שישה פינים ממשפחת BMP280/BME280: ‏VCC, GND, SCL, SDA, CSB, SDO. בדקו את סימוני הלוח שלכם.",
+          "en": "Six-pin BMP280/BME280-family module example: VCC, GND, SCL, SDA, CSB, SDO. Check your board labels."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-1143",
+        "kind": "circuit",
+        "page": 163,
+        "note": {
+          "ru": "Схема интерфейсного подключения BMP280: питание, развязка и линии I²C/SPI.",
+          "he": "סכמת חיבור הממשק של BMP280: אספקה, סינון וקווי I²C/SPI.",
+          "en": "BMP280 interface circuit: supply, decoupling and I²C/SPI lines."
         },
         "sourceType": "book",
         "url": null
@@ -831,6 +1567,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-1143",
+        "kind": "circuit",
+        "page": 163,
+        "note": {
+          "ru": "Схема из общего раздела BMP280/BME280: на рисунке указан BMP280. Это пример интерфейсного подключения, не схема измерительного ядра BME280.",
+          "he": "סכמה מהפרק המשותף BMP280/BME280: באיור מצוין BMP280. זו דוגמת חיבור הממשק, ולא סכמה של ליבת המדידה BME280.",
+          "en": "From the shared BMP280/BME280 chapter: the drawing names BMP280. This is an interface wiring example, not the BME280 sensing-core schematic."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1134",
+        "kind": "pinout",
+        "page": 161,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "lm75": {
@@ -854,6 +1614,18 @@
           "ru": "Внутренняя блок-схема LM75 с измерением температуры и регистрами.",
           "he": "תרשים בלוקים פנימי של LM75 עם מדידה ואוגרים.",
           "en": "LM75 internal block diagram with sensing and registers."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1177",
+        "kind": "connection",
+        "page": 167,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
         },
         "sourceType": "book",
         "url": null
@@ -883,6 +1655,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1194",
+        "kind": "pinout",
+        "page": 170,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1199",
+        "kind": "connection",
+        "page": 171,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "microsd": {
@@ -909,6 +1705,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1209",
+        "kind": "pinout",
+        "page": 173,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-sd-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Схема Waveshare Micro SD Storage Board с питанием 3.3 V и контактами карты. Это другой модуль, не полная схема синего адаптера с преобразователем уровней.",
+          "he": "סכמת Waveshare Micro SD Storage Board באספקה 3.3 V ופיני הכרטיס. זהו מודול אחר, ולא סכמה מלאה של המתאם הכחול עם ממיר הרמות.",
+          "en": "Waveshare Micro SD Storage Board circuit at 3.3 V with card pins. A different module, not the complete blue adapter with level shifter."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://files.waveshare.com/upload/8/83/Micro-SD-Storage-Board-Schematic.pdf"
       }
     },
     "dht11": {
@@ -932,6 +1752,30 @@
           "ru": "Корпуса и открытые сенсоры: DHT11 справа.",
           "he": "מארזים וחיישנים פתוחים: DHT11 מימין.",
           "en": "Housings and exposed sensors: DHT11 on the right."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1230",
+        "kind": "connection",
+        "page": 177,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1229",
+        "kind": "pinout",
+        "page": 177,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -961,6 +1805,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "wiring": {
+        "asset": "book-1230",
+        "kind": "connection",
+        "page": 177,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1229",
+        "kind": "pinout",
+        "page": 177,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "hcsr04": {
@@ -984,6 +1852,30 @@
           "ru": "Последовательность Trigger, ультразвуковой посылки и Echo; не физический разрез.",
           "he": "תזמון Trigger, שידור אולטרסוני ו־Echo; לא חתך פיזי.",
           "en": "Trigger, ultrasonic burst and Echo timing; not a physical cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1261",
+        "kind": "connection",
+        "page": 183,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1240",
+        "kind": "pinout",
+        "page": 179,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -1013,6 +1905,18 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1271",
+        "kind": "pinout",
+        "page": 185,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "keypad": {
@@ -1036,6 +1940,30 @@
           "ru": "Послойное устройство мембранной клавиатуры.",
           "he": "מבנה שכבות של לוח מקשים ממברני.",
           "en": "Exploded layer construction of a membrane keypad."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-1285",
+        "kind": "circuit",
+        "page": 188,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1290",
+        "kind": "pinout",
+        "page": 189,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -1065,6 +1993,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1303",
+        "kind": "pinout",
+        "page": 192,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1309",
+        "kind": "connection",
+        "page": 193,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "lcd1602": {
@@ -1088,6 +2040,30 @@
           "ru": "Увеличенная матрица точек знакоместа; не разрез жидкокристаллических слоёв.",
           "he": "מטריצת נקודות מוגדלת של תו; לא חתך שכבות הגביש הנוזלי.",
           "en": "Enlarged character dot matrix; not a liquid-crystal layer cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1328",
+        "kind": "connection",
+        "page": 197,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1319",
+        "kind": "pinout",
+        "page": 195,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -1117,6 +2093,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1348",
+        "kind": "pinout",
+        "page": 201,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-lcd-i2c-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Опорная схема PCF8574 → LCD из руководства Handson Technology: адресные перемычки, SDA/SCL, D4–D7, RS/RW/E и транзистор подсветки. Разводку конкретного адаптера нужно сверять.",
+          "he": "סכמת ייחוס PCF8574 → LCD ממדריך Handson Technology: גשרי כתובת, SDA/SCL, ‏D4–D7, ‏RS/RW/E וטרנזיסטור התאורה. יש לבדוק את מיפוי המתאם המסוים.",
+          "en": "PCF8574 → LCD reference circuit from Handson Technology: address jumpers, SDA/SCL, D4–D7, RS/RW/E and backlight transistor. Check the mapping of the exact adapter."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://handsontec.com/dataspecs/module/I2C_LCD_Interface.pdf"
       }
     },
     "seven-segment": {
@@ -1140,6 +2140,30 @@
           "ru": "Расположение сегментов и внутренняя схема светодиодов.",
           "he": "סידור המקטעים והחיבורים הפנימיים של הנוריות.",
           "en": "Segment layout and internal LED wiring."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-1367",
+        "kind": "circuit",
+        "page": 205,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1360",
+        "kind": "pinout",
+        "page": 204,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -1169,6 +2193,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1371",
+        "kind": "pinout",
+        "page": 206,
+        "note": {
+          "ru": "Общая схема трёхразрядного индикатора из книги. Номера выводов конкретного корпуса смотрите во вкладке документации Kingbright.",
+          "he": "תרשים כללי של תצוגה בת שלוש ספרות מהספר. למספרי פינים של מארז מסוים ראו תיעוד Kingbright.",
+          "en": "Generic three-digit display diagram from the book. See the Kingbright documentation view for package-specific pin numbers."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "package-pinout": {
+        "asset": "manufacturer-three-digit-dimensions.png",
+        "kind": "pinout",
+        "page": null,
+        "note": {
+          "ru": "Чертёж и электрические соединения семейства Kingbright BA/BC56-11 и -12. Выберите именно свою модификацию: анод/катод и номера выводов различаются.",
+          "he": "שרטוט וחיבורים של משפחת Kingbright BA/BC56-11 ו־‎-12. יש לבחור את הדגם המדויק: אנודה/קתודה ומספרי פינים שונים.",
+          "en": "Kingbright BA/BC56-11 and -12 family drawings and connections. Use the exact variant: common anode/cathode and pin numbers differ."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=BC56-11SURKWA"
       }
     },
     "tm1637": {
@@ -1195,6 +2243,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1382",
+        "kind": "pinout",
+        "page": 208,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-tm1637-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Официальная схема Seeed Grove 4-Digit Display V1.0 на TM1637. Сегменты, подтяжки CLK/DIO, фильтры и разъём; это вариант Grove, не точная копия синей платы на фото.",
+          "he": "סכמת Seeed Grove 4-Digit Display V1.0 הרשמית עם TM1637. מקטעים, נגדי משיכה של CLK/DIO, מסננים ומחבר; זו גרסת Grove, ולא העתק של הלוח הכחול שבצילום.",
+          "en": "Official Seeed Grove 4-Digit Display V1.0 TM1637 schematic. Segments, CLK/DIO pull-ups, filtering and connector; a Grove variant, not an exact copy of the pictured blue board."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://wiki.seeedstudio.com/Grove-4-Digit_Display/"
       }
     },
     "nokia5110": {
@@ -1221,6 +2293,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1395",
+        "kind": "pinout",
+        "page": 211,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-nokia-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Схема применения PCD8544 от Philips: соединение контроллера с LCD и внешние конденсаторы. Это не полная схема платы Nokia 5110.",
+          "he": "תרשים היישום של PCD8544 מתיעוד Philips: חיבור הבקר ל־LCD וקבלים חיצוניים. זו אינה הסכמה המלאה של לוח Nokia 5110.",
+          "en": "Philips PCD8544 application diagram: controller-to-LCD connections and external capacitors. This is not the complete Nokia 5110 breakout schematic."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.sudo.is/docs/esphome/components/pcd8544/pcd8544.pdf"
       }
     },
     "oled": {
@@ -1247,6 +2343,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "pinout": {
+        "asset": "book-1408",
+        "kind": "pinout",
+        "page": 214,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "spi-pinout": {
+        "asset": "book-1409",
+        "kind": "pinout",
+        "page": 214,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "manufacturer-circuit": {
+        "asset": "manufacturer-oled-extra.png",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Официальная схема Waveshare OLED 0.96″: SSD1306, конденсаторы, BS0/BS1 и линии SPI/I²C. Вариант платы и порядок контактов отличаются от некоторых модулей из книги.",
+          "he": "סכמת Waveshare OLED ‏0.96″ הרשמית: SSD1306, קבלים, BS0/BS1 וקווי SPI/I²C. גרסת הלוח וסדר המגעים שונים בחלק מהמודולים שבספר.",
+          "en": "Official Waveshare 0.96-inch OLED schematic: SSD1306, capacitors, BS0/BS1 and SPI/I²C lines. Board variant and connector order differ from some book modules."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://files.waveshare.com/upload/d/dc/0.96inch-OLED-Schematic.pdf"
       }
     },
     "dot-matrix": {
@@ -1270,6 +2402,18 @@
           "ru": "Внутренние соединения строк и столбцов светодиодов.",
           "he": "החיבורים הפנימיים של שורות ועמודות הנוריות.",
           "en": "Internal LED row and column connections."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1446",
+        "kind": "pinout",
+        "page": 222,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -1299,6 +2443,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "wiring": {
+        "asset": "book-1481",
+        "kind": "connection",
+        "page": 229,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1477",
+        "kind": "pinout",
+        "page": 228,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "ws2812b": {
@@ -1322,6 +2490,30 @@
           "ru": "Увеличенное устройство WS2812B с тремя кристаллами LED и контроллером.",
           "he": "מבנה מוגדל של WS2812B עם שלושה שבבי LED ובקר.",
           "en": "Enlarged WS2812B construction with three LED dies and a controller."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1500",
+        "kind": "connection",
+        "page": 233,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1491",
+        "kind": "annotated",
+        "page": 231,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
         },
         "sourceType": "book",
         "url": null
@@ -1351,6 +2543,18 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "wiring": {
+        "asset": "book-1624",
+        "kind": "circuit",
+        "page": 256,
+        "note": {
+          "ru": "Пример H-моста из раздела драйверов: полярность питания двигателя меняется электронными ключами. Это не внутренняя схема самого двигателя.",
+          "he": "דוגמת גשר H מפרק הדרייברים: קוטביות המתח במנוע משתנה באמצעות מתגים אלקטרוניים. זו אינה הסכמה הפנימית של המנוע.",
+          "en": "H-bridge example from the driver chapter: electronic switches reverse the motor supply polarity. This is not the motor internal circuit."
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "servo": {
@@ -1374,6 +2578,30 @@
           "ru": "Разрез позиционного сервопривода и блок-схема обратной связи.",
           "he": "חתך של סרוו מיקום ותרשים בלוקים של המשוב.",
           "en": "Positional-servo cutaway and feedback block diagram."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1535",
+        "kind": "connection",
+        "page": 241,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1531",
+        "kind": "pinout",
+        "page": 240,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
@@ -1403,6 +2631,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-1547",
+        "kind": "circuit",
+        "page": 243,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1552",
+        "kind": "construction",
+        "page": 244,
+        "note": {
+          "ru": "Обозначенные части конструкции",
+          "he": "חלקי המבנה המסומנים",
+          "en": "Labelled construction parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1546",
+        "kind": "pinout",
+        "page": 243,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "uln2003": {
@@ -1426,6 +2690,18 @@
           "ru": "Внутренняя схема ULN2003A и пример переключения нагрузки.",
           "he": "הסכמה הפנימית של ULN2003A ודוגמת מיתוג עומס.",
           "en": "ULN2003A internal circuit and load-switching example."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-1587",
+        "kind": "circuit",
+        "page": 249,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
         },
         "sourceType": "book",
         "url": null
@@ -1455,6 +2731,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "parts": {
+        "asset": "book-1614",
+        "kind": "annotated",
+        "page": 254,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1609",
+        "kind": "pinout",
+        "page": 253,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1619",
+        "kind": "connection",
+        "page": 255,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "l298n-stepper": {
@@ -1478,6 +2790,42 @@
           "ru": "Четыре состояния двух H-мостов, управляющих обмотками.",
           "he": "ארבעה מצבים של שני גשרי H המניעים את הסלילים.",
           "en": "Four states of two H-bridges driving the windings."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1614",
+        "kind": "annotated",
+        "page": 254,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1609",
+        "kind": "pinout",
+        "page": 253,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1635",
+        "kind": "connection",
+        "page": 259,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
         },
         "sourceType": "book",
         "url": null
@@ -1507,6 +2855,30 @@
         },
         "sourceType": "manufacturer",
         "url": "https://toshiba.semicon-storage.com/us/semiconductor/knowledge/faq/mosfet_common/what-is-a-transistor.html"
+      },
+      "circuit": {
+        "asset": "book-1642",
+        "kind": "circuit",
+        "page": 261,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "manufacturer-bc547-page1.png",
+        "kind": "pinout",
+        "page": null,
+        "note": {
+          "ru": "Документация KEC BC546/547/548: C, B, E и ориентация корпуса TO-92.",
+          "he": "תיעוד KEC BC546/547/548: ‏C, B, E וכיוון מארז TO-92.",
+          "en": "KEC BC546/547/548 documentation: C, B, E and TO-92 package orientation."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.keccorp.com/en/product/product_view.asp?idx=282"
       }
     },
     "darlington": {
@@ -1530,6 +2902,18 @@
           "ru": "Пара транзисторов BC548B и BC639 в схеме Дарлингтона.",
           "he": "זוג טרנזיסטורים BC548B ו־BC639 בחיבור דרלינגטון.",
           "en": "BC548B and BC639 transistor pair in a Darlington arrangement."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "circuit": {
+        "asset": "book-1644",
+        "kind": "circuit",
+        "page": 261,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
         },
         "sourceType": "book",
         "url": null
@@ -1559,6 +2943,42 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-1663",
+        "kind": "circuit",
+        "page": 265,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1655",
+        "kind": "annotated",
+        "page": 263,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "wiring": {
+        "asset": "book-1659",
+        "kind": "connection",
+        "page": 264,
+        "note": {
+          "ru": "Схема подключения",
+          "he": "תרשים חיבורים",
+          "en": "Wiring diagram"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "isd1820": {
@@ -1582,6 +3002,18 @@
           "ru": "Схема включения ISD1820 с микрофоном, кнопками и динамиком.",
           "he": "סכמת חיבור ISD1820 עם מיקרופון, לחצנים ורמקול.",
           "en": "ISD1820 circuit with microphone, buttons and speaker."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1671",
+        "kind": "annotated",
+        "page": 267,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
         },
         "sourceType": "book",
         "url": null
@@ -1611,6 +3043,30 @@
         },
         "sourceType": "book",
         "url": null
+      },
+      "circuit": {
+        "asset": "book-1682",
+        "kind": "circuit",
+        "page": 269,
+        "note": {
+          "ru": "Электрическая схема",
+          "he": "סכמה חשמלית",
+          "en": "Electrical schematic"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "parts": {
+        "asset": "book-1678",
+        "kind": "annotated",
+        "page": 268,
+        "note": {
+          "ru": "Детали модуля с подписями",
+          "he": "חלקי המודול עם כיתובים",
+          "en": "Labelled module parts"
+        },
+        "sourceType": "book",
+        "url": null
       }
     },
     "isd1700": {
@@ -1634,6 +3090,18 @@
           "ru": "Внутренняя блок-схема ISD1700: память, звуковой тракт и SPI.",
           "he": "תרשים בלוקים פנימי של ISD1700: זיכרון, מסלול שמע ו־SPI.",
           "en": "ISD1700 internal block diagram: memory, audio chain and SPI."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "pinout": {
+        "asset": "book-1694",
+        "kind": "pinout",
+        "page": 271,
+        "note": {
+          "ru": "Выводы и их обозначения",
+          "he": "פינים וסימוניהם",
+          "en": "Pins and their labels"
         },
         "sourceType": "book",
         "url": null
