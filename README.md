@@ -1,0 +1,27 @@
+# Sensor Book Atlas
+
+Interactive electronics demonstrations based on **Sensor ProjectBook v2.0**.
+
+- 63 topics organized into 10 categories.
+- Hebrew by default; Russian and English are available in the language menu.
+- Sensor responses, serial protocol timing, displays, motors and audio models.
+- Self-contained `index.html`: open it directly, or serve it with GitHub Pages.
+- Original illustrations with metallic, plastic and PCB materials.
+
+Choose a category or search for a component, open its demonstration, then adjust the controls. Protocol demonstrations also support single stepping. The Run button starts a slowed teaching demonstration; reduced-motion preferences disable automatic playback.
+
+PDF page references follow the original 273-page book. The original book is **not included**. You may choose a local PDF through the book button; it stays in your browser and is never uploaded.
+
+These are simplified teaching models. Relative gas, dust, moisture, force and optical responses are not sensor calibration. Pulse waveforms are synthetic and do not provide medical measurements. There is no hardware connection.
+
+## GitHub Pages
+
+Publish the root of the `main` branch. No build step, API key or installation is needed. Keep `.nojekyll` next to `index.html`.
+
+## Attribution
+
+Geometry was authored using [Anatomy](https://github.com/wheresryan22/anatomy), licensed under the MIT License. See `THIRD_PARTY_NOTICES.txt`. Book structure and topics are referenced; the original PDF and its illustrations are not redistributed.
+
+## עברית
+
+63 הדגמות לימודיות ב־10 קטגוריות. עברית היא שפת ברירת המחדל; אפשר לבחור רוסית או אנגלית. פתחו נושא, שנו את המחוונים ועקבו אחר המנגנון והאותות. החישובים הם מודלים להמחשה ואינם מדידות מחומרה אמיתית.
