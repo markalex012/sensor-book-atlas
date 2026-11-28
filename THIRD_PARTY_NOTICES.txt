@@ -1,3 +1,11 @@
+IMAGE SOURCES
+
+Selected photographs and diagrams are taken from Sensor ProjectBook v2.0 supplied by the site owner, and from the official product and technical documentation of Texas Instruments, Pololu, Kingbright, KEC and Toshiba. Individual book-page references and manufacturer links are listed in ASSET_SOURCES.json and beside each image. Original image labels and watermarks are retained. The complete book is not included.
+
+Original source images retain their respective attribution; the Anatomy MIT license below does not grant rights to these images. The previous generated-geometry version used Anatomy; no generated device scenes remain in this release.
+
+ANATOMY LICENSE (EARLIER GEOMETRY TOOLING)
+
 MIT License
 
 Copyright (c) 2026 Ryan

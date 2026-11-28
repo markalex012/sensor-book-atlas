@@ -1,0 +1,1643 @@
+{
+  "book": "Sensor ProjectBook v2.0",
+  "topics": {
+    "open-drain": {
+      "external": {
+        "asset": "book-399",
+        "kind": "diagram",
+        "page": 5,
+        "note": {
+          "ru": "Оригинальная схема выходных каскадов",
+          "he": "תרשים מקורי של דרגות המוצא",
+          "en": "Original diagram of output stages"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-403",
+        "kind": "circuit",
+        "page": 6,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "i2c": {
+      "external": {
+        "asset": "book-416",
+        "kind": "connection",
+        "page": 8,
+        "note": {
+          "ru": "Оригинальная схема подключения",
+          "he": "תרשים חיבורים מקורי",
+          "en": "Original connection diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-441",
+        "kind": "timing",
+        "page": 13,
+        "note": {
+          "ru": "Оригинальная временная диаграмма обмена",
+          "he": "תרשים תזמון מקורי של התקשורת",
+          "en": "Original communication timing diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "spi": {
+      "external": {
+        "asset": "book-461",
+        "kind": "connection",
+        "page": 18,
+        "note": {
+          "ru": "Оригинальная схема подключения",
+          "he": "תרשים חיבורים מקורי",
+          "en": "Original connection diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-462",
+        "kind": "block",
+        "page": 18,
+        "note": {
+          "ru": "Топология SPI с отдельными линиями выбора устройств",
+          "he": "מבנה SPI עם קווי בחירה נפרדים לרכיבים",
+          "en": "SPI topology with separate target-select lines"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "onewire": {
+      "external": {
+        "asset": "book-474",
+        "kind": "connection",
+        "page": 21,
+        "note": {
+          "ru": "Оригинальная схема подключения",
+          "he": "תרשים חיבורים מקורי",
+          "en": "Original connection diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-482",
+        "kind": "timing",
+        "page": 23,
+        "note": {
+          "ru": "Оригинальная временная диаграмма обмена",
+          "he": "תרשים תזמון מקורי של התקשורת",
+          "en": "Original communication timing diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "uart": {
+      "external": {
+        "asset": "book-487",
+        "kind": "connection",
+        "page": 24,
+        "note": {
+          "ru": "Оригинальная схема подключения",
+          "he": "תרשים חיבורים מקורי",
+          "en": "Original connection diagram"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-498",
+        "kind": "timing",
+        "page": 27,
+        "note": {
+          "ru": "Кадр UART: старт, данные, необязательная чётность и стоп; симулятор использует 8N1 без чётности",
+          "he": "מסגרת UART: התחלה, נתונים, זוגיות ועצירה; הסימולטור משתמש ב־8N1 ללא זוגיות",
+          "en": "UART frame with start, data, optional parity and stop; the simulator uses 8N1 without parity"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "ldr": {
+      "external": {
+        "asset": "book-535",
+        "kind": "photo",
+        "page": 36,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-533",
+        "kind": "construction",
+        "page": 36,
+        "note": {
+          "ru": "Оригинальная иллюстрация конструкции чувствительного узла",
+          "he": "איור מקורי של מבנה יחידת החישה",
+          "en": "Original illustration of the sensing mechanism"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "temt6000": {
+      "external": {
+        "asset": "book-549",
+        "kind": "photo",
+        "page": 39,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-550",
+        "kind": "circuit",
+        "page": 39,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "ir-obstacle": {
+      "external": {
+        "asset": "book-563",
+        "kind": "photo",
+        "page": 41,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-571",
+        "kind": "circuit",
+        "page": 42,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "float": {
+      "external": {
+        "asset": "book-575",
+        "kind": "photo",
+        "page": 43,
+        "note": {
+          "ru": "Реальная фотография поплавкового выключателя; исходник невысокого разрешения",
+          "he": "צילום אמיתי של מפסק מצוף; המקור ברזולוציה נמוכה",
+          "en": "Real float-switch photograph; source has low resolution"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-576",
+        "kind": "construction",
+        "page": 43,
+        "note": {
+          "ru": "Положение поплавка при двух уровнях воды",
+          "he": "מצב המצוף בשני מפלסי מים",
+          "en": "Float position at two water levels"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "pir": {
+      "external": {
+        "asset": "book-587",
+        "kind": "photo",
+        "page": 45,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-591",
+        "kind": "construction",
+        "page": 46,
+        "note": {
+          "ru": "Линза Френеля направляет зоны ИК-излучения на пироэлектрический элемент",
+          "he": "עדשת פרנל ממקדת אזורי תת־אדום אל הרכיב הפירואלקטרי",
+          "en": "Fresnel lens directs infrared detection zones to the pyroelectric element"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "mq2": {
+      "external": {
+        "asset": "book-633",
+        "kind": "photo",
+        "page": 54,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-644",
+        "kind": "cutaway",
+        "page": 56,
+        "note": {
+          "ru": "Керамика, покрытие SnO₂ и нагревательная спираль",
+          "he": "קרמיקה, ציפוי SnO₂ וסליל חימום",
+          "en": "Ceramic, SnO₂ coating and heating coil"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "mq3": {
+      "external": {
+        "asset": "book-674",
+        "kind": "photo",
+        "page": 61,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-687",
+        "kind": "cutaway",
+        "page": 63,
+        "note": {
+          "ru": "Разрез нагреваемого чувствительного элемента MQ-3",
+          "he": "חתך ברכיב החישה המחומם של MQ-3",
+          "en": "Section of the heated MQ-3 sensing element"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "lm35": {
+      "external": {
+        "asset": "manufacturer-lm35-package.png",
+        "kind": "package",
+        "page": null,
+        "note": {
+          "ru": "Корпус TO-92 из официального каталога Texas Instruments; это изображение производителя, не наша 3D-модель.",
+          "he": "מארז TO-92 מתוך קטלוג Texas Instruments; תמונת היצרן, לא מודל שיצרנו.",
+          "en": "TO-92 package from the Texas Instruments catalogue; a manufacturer image, not our own 3D model."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.ti.com/product/LM35"
+      },
+      "internal": {
+        "asset": "manufacturer-lm35-functional.gif",
+        "kind": "circuit",
+        "page": null,
+        "note": {
+          "ru": "Типовая схема включения LM35 из документации Texas Instruments.",
+          "he": "חיבור טיפוסי של LM35 מתוך תיעוד Texas Instruments.",
+          "en": "Typical LM35 application circuit from Texas Instruments documentation."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.ti.com/product/LM35"
+      }
+    },
+    "flame": {
+      "external": {
+        "asset": "book-723",
+        "kind": "photo",
+        "page": 71,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-727",
+        "kind": "circuit",
+        "page": 72,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "sound-sensor": {
+      "external": {
+        "asset": "book-736",
+        "kind": "photo",
+        "page": 74,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-738",
+        "kind": "cutaway",
+        "page": 74,
+        "note": {
+          "ru": "Разрез микрофона: мембрана и задняя пластина",
+          "he": "חתך במיקרופון: דיאפרגמה ולוח אחורי",
+          "en": "Microphone section: diaphragm and back plate"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "soil": {
+      "external": {
+        "asset": "book-765",
+        "kind": "photo",
+        "page": 80,
+        "note": {
+          "ru": "Двухэлектродный резистивный щуп влажности почвы",
+          "he": "גשוש לחות קרקע התנגדותי בעל שתי אלקטרודות",
+          "en": "Two-electrode resistive soil-moisture probe"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-770",
+        "kind": "circuit",
+        "page": 81,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "water-level": {
+      "external": {
+        "asset": "book-782",
+        "kind": "photo",
+        "page": 84,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-788",
+        "kind": "circuit",
+        "page": 85,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "rain": {
+      "external": {
+        "asset": "book-799",
+        "kind": "photo",
+        "page": 88,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-809",
+        "kind": "circuit",
+        "page": 90,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "fsr": {
+      "external": {
+        "asset": "book-848",
+        "kind": "photo",
+        "page": 102,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-849",
+        "kind": "construction",
+        "page": 102,
+        "note": {
+          "ru": "Послойная конструкция FSR с проводящими дорожками и углеродным слоем",
+          "he": "מבנה שכבות FSR עם מסלולים מוליכים ושכבת פחמן",
+          "en": "Layered FSR construction with conductive tracks and carbon layer"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "flex": {
+      "external": {
+        "asset": "book-883",
+        "kind": "photo",
+        "page": 108,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-884",
+        "kind": "construction",
+        "page": 108,
+        "note": {
+          "ru": "Подложка, проводящие чернила и сегментированный проводник",
+          "he": "מצע, דיו מוליך ומוליך מקוטע",
+          "en": "Substrate, conductive ink and segmented conductor"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "reed": {
+      "external": {
+        "asset": "book-898",
+        "kind": "photo",
+        "page": 111,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-903",
+        "kind": "construction",
+        "page": 112,
+        "note": {
+          "ru": "Капсула, герметичные вводы и ферромагнитные контакты",
+          "he": "קפסולה, מעברים אטומים ומגעים פרומגנטיים",
+          "en": "Capsule, hermetic seals and ferromagnetic contacts"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "hall49e": {
+      "external": {
+        "asset": "book-918",
+        "kind": "photo",
+        "page": 115,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-928",
+        "kind": "block",
+        "page": 117,
+        "note": {
+          "ru": "Функциональная схема линейного датчика Холла; это не разрез корпуса",
+          "he": "תרשים תפקודי של חיישן הול ליניארי, ולא חתך במארז",
+          "en": "Linear Hall sensor functional diagram, not a package cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "ball-tilt": {
+      "external": {
+        "asset": "book-940",
+        "kind": "photo",
+        "page": 120,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-944",
+        "kind": "cutaway",
+        "page": 121,
+        "note": {
+          "ru": "Шарик внутри корпуса замыкает или размыкает контакты",
+          "he": "כדור בתוך המארז סוגר או פותח את המגעים",
+          "en": "A ball inside the housing closes or opens the contacts"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "pulse-analog": {
+      "external": {
+        "asset": "book-956",
+        "kind": "photo",
+        "page": 123,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-964",
+        "kind": "construction",
+        "page": 124,
+        "note": {
+          "ru": "Светодиод и фотоприёмник наблюдают отражение света в тканях",
+          "he": "נורית ומקלט אור מודדים את החזרת האור ברקמה",
+          "en": "An LED and photosensor observe reflected light in tissue"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "tcs3200": {
+      "external": {
+        "asset": "book-977",
+        "kind": "photo",
+        "page": 127,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-988",
+        "kind": "construction",
+        "page": 129,
+        "note": {
+          "ru": "Макрофотография чувствительного кристалла под прозрачной крышкой",
+          "he": "צילום תקריב של שבב החישה מתחת למכסה השקוף",
+          "en": "Macro photograph of the sensing die under its transparent cover"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "joystick": {
+      "external": {
+        "asset": "book-999",
+        "kind": "photo",
+        "page": 131,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1005",
+        "kind": "construction",
+        "page": 132,
+        "note": {
+          "ru": "Карданный механизм и поворотные оси джойстика",
+          "he": "מנגנון הגימבל והצירים הסיבוביים של הג׳ויסטיק",
+          "en": "Joystick gimbal mechanism and rotating shafts"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "yl99": {
+      "external": {
+        "asset": "book-1043",
+        "kind": "photo",
+        "page": 142,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1048",
+        "kind": "circuit",
+        "page": 143,
+        "note": {
+          "ru": "Электрическая схема компонента, а не физический разрез",
+          "he": "מעגל חשמלי של הרכיב, ולא חתך פיזי",
+          "en": "Electrical circuit of the component, not a physical cutaway"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "dust": {
+      "external": {
+        "asset": "book-1052",
+        "kind": "photo",
+        "page": 144,
+        "note": {
+          "ru": "Оригинальная фотография компонента из книги",
+          "he": "צילום מקורי של הרכיב מתוך הספר",
+          "en": "Original component photograph from the book"
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1058",
+        "kind": "construction",
+        "page": 145,
+        "note": {
+          "ru": "Разобранный датчик: плата, камера, ИК-светодиод, фотодиод и линзы",
+          "he": "החיישן מפורק: לוח, תא, נורית תת־אדום, פוטודיודה ועדשות",
+          "en": "Disassembled sensor: board, chamber, IR emitter, photodiode and lenses"
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "max30100": {
+      "external": {
+        "asset": "book-1070",
+        "kind": "photo",
+        "page": 148,
+        "note": {
+          "ru": "Модуль MAX30100 с оптическим сенсором.",
+          "he": "מודול MAX30100 עם חיישן אופטי.",
+          "en": "MAX30100 module with optical sensor."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1095",
+        "kind": "block",
+        "page": 153,
+        "note": {
+          "ru": "Функциональные узлы MAX30100; это блок-схема, не разрез корпуса.",
+          "he": "יחידות MAX30100 בתרשים בלוקים, לא חתך פיזי.",
+          "en": "MAX30100 functional blocks; a block diagram, not a physical cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "ds1307": {
+      "external": {
+        "asset": "book-1099",
+        "kind": "photo",
+        "page": 154,
+        "note": {
+          "ru": "Плата часов реального времени DS1307.",
+          "he": "לוח שעון זמן אמת DS1307.",
+          "en": "DS1307 real-time clock board."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1115",
+        "kind": "block",
+        "page": 157,
+        "note": {
+          "ru": "Внутренняя блок-схема DS1307 и цепь резервного питания.",
+          "he": "תרשים בלוקים פנימי של DS1307 והזנת גיבוי.",
+          "en": "DS1307 internal block diagram and backup supply."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "bmp280": {
+      "external": {
+        "asset": "book-1133",
+        "kind": "photo",
+        "page": 161,
+        "note": {
+          "ru": "Модуль датчика давления BMP280.",
+          "he": "מודול חיישן לחץ BMP280.",
+          "en": "BMP280 pressure-sensor module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1144",
+        "kind": "block",
+        "page": 163,
+        "note": {
+          "ru": "Измерительный тракт BMP280: чувствительный элемент, АЦП и цифровой интерфейс.",
+          "he": "מסלול המדידה של BMP280: אלמנט חישה, ADC וממשק ספרתי.",
+          "en": "BMP280 measurement chain: sensing element, ADC and digital interface."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "bme280": {
+      "external": {
+        "asset": "book-1138",
+        "kind": "photo",
+        "page": 162,
+        "note": {
+          "ru": "Сравнение модулей: BMP280 слева, BME280 справа.",
+          "he": "השוואת מודולים: BMP280 משמאל, BME280 מימין.",
+          "en": "Module comparison: BMP280 left, BME280 right."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1139",
+        "kind": "construction",
+        "page": 162,
+        "note": {
+          "ru": "Компоненты платы BME280; это устройство модуля, не разрез MEMS-сенсора.",
+          "he": "רכיבי לוח BME280; מבנה המודול, לא חתך של חיישן MEMS.",
+          "en": "BME280 board components; module construction, not a MEMS-die cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "lm75": {
+      "external": {
+        "asset": "book-1155",
+        "kind": "photo",
+        "page": 165,
+        "note": {
+          "ru": "Модуль цифрового термометра LM75.",
+          "he": "מודול מדחום ספרתי LM75.",
+          "en": "LM75 digital-temperature module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1157",
+        "kind": "block",
+        "page": 165,
+        "note": {
+          "ru": "Внутренняя блок-схема LM75 с измерением температуры и регистрами.",
+          "he": "תרשים בלוקים פנימי של LM75 עם מדידה ואוגרים.",
+          "en": "LM75 internal block diagram with sensing and registers."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "rfid": {
+      "external": {
+        "asset": "book-1189",
+        "kind": "photo",
+        "page": 169,
+        "note": {
+          "ru": "Модуль RC522 с картой и брелоком-меткой.",
+          "he": "מודול RC522 עם כרטיס ותג מחזיק מפתחות.",
+          "en": "RC522 module with card and key-fob tag."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1195",
+        "kind": "circuit",
+        "page": 170,
+        "note": {
+          "ru": "Электрическая схема модуля MFRC522 и антенны.",
+          "he": "סכמה חשמלית של מודול MFRC522 והאנטנה.",
+          "en": "MFRC522 module and antenna circuit schematic."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "microsd": {
+      "external": {
+        "asset": "book-1203",
+        "kind": "photo",
+        "page": 172,
+        "note": {
+          "ru": "Плата-адаптер карты microSD.",
+          "he": "לוח מתאם לכרטיס microSD.",
+          "en": "microSD adapter board."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1204",
+        "kind": "construction",
+        "page": 172,
+        "note": {
+          "ru": "Разъём, преобразователь уровней и стабилизатор на плате; не устройство самой карты.",
+          "he": "מחבר, ממיר רמות ומייצב בלוח; לא מבנה הכרטיס עצמו.",
+          "en": "Socket, level shifter and regulator on the board; not the card internals."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "dht11": {
+      "external": {
+        "asset": "book-1218",
+        "kind": "photo",
+        "page": 175,
+        "note": {
+          "ru": "DHT11 синий слева, DHT22 белый справа.",
+          "he": "DHT11 כחול משמאל, DHT22 לבן מימין.",
+          "en": "DHT11 blue left, DHT22 white right."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1223",
+        "kind": "construction",
+        "page": 176,
+        "note": {
+          "ru": "Корпуса и открытые сенсоры: DHT11 справа.",
+          "he": "מארזים וחיישנים פתוחים: DHT11 מימין.",
+          "en": "Housings and exposed sensors: DHT11 on the right."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "dht22": {
+      "external": {
+        "asset": "book-1218",
+        "kind": "photo",
+        "page": 175,
+        "note": {
+          "ru": "DHT11 синий слева, DHT22 белый справа.",
+          "he": "DHT11 כחול משמאל, DHT22 לבן מימין.",
+          "en": "DHT11 blue left, DHT22 white right."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1223",
+        "kind": "construction",
+        "page": 176,
+        "note": {
+          "ru": "Корпуса и открытые сенсоры: DHT22 слева.",
+          "he": "מארזים וחיישנים פתוחים: DHT22 משמאל.",
+          "en": "Housings and exposed sensors: DHT22 on the left."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "hcsr04": {
+      "external": {
+        "asset": "book-1234",
+        "kind": "photo",
+        "page": 178,
+        "note": {
+          "ru": "Настоящий модуль HC-SR04 с двумя ультразвуковыми преобразователями.",
+          "he": "מודול HC-SR04 עם שני מתמרים אולטרסוניים.",
+          "en": "HC-SR04 module with two ultrasonic transducers."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1246",
+        "kind": "timing",
+        "page": 180,
+        "note": {
+          "ru": "Последовательность Trigger, ультразвуковой посылки и Echo; не физический разрез.",
+          "he": "תזמון Trigger, שידור אולטרסוני ו־Echo; לא חתך פיזי.",
+          "en": "Trigger, ultrasonic burst and Echo timing; not a physical cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "encoder": {
+      "external": {
+        "asset": "book-1265",
+        "kind": "photo",
+        "page": 184,
+        "note": {
+          "ru": "Механический поворотный энкодер на модуле.",
+          "he": "מקודד סיבובי מכני על מודול.",
+          "en": "Mechanical rotary encoder module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1275",
+        "kind": "circuit",
+        "page": 186,
+        "note": {
+          "ru": "Контакты A/B и их квадратурные сигналы.",
+          "he": "מגעי A/B ואותות הריבוע שלהם.",
+          "en": "A/B contacts and their quadrature signals."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "keypad": {
+      "external": {
+        "asset": "book-1279",
+        "kind": "photo",
+        "page": 187,
+        "note": {
+          "ru": "Мембранные клавиатуры 4×3 и 4×4.",
+          "he": "לוחות מקשים ממברניים 4×3 ו־4×4.",
+          "en": "4×3 and 4×4 membrane keypads."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1280",
+        "kind": "construction",
+        "page": 187,
+        "note": {
+          "ru": "Послойное устройство мембранной клавиатуры.",
+          "he": "מבנה שכבות של לוח מקשים ממברני.",
+          "en": "Exploded layer construction of a membrane keypad."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "rgb": {
+      "external": {
+        "asset": "book-1297",
+        "kind": "photo",
+        "page": 191,
+        "note": {
+          "ru": "Четырёхвыводной RGB-светодиод.",
+          "he": "נורית RGB בעלת ארבע רגליים.",
+          "en": "Four-lead RGB LED."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1302",
+        "kind": "circuit",
+        "page": 192,
+        "note": {
+          "ru": "Три светодиодных перехода: общий катод или общий анод.",
+          "he": "שלושה צומתי LED: קתודה או אנודה משותפת.",
+          "en": "Three LED junctions: common cathode or common anode."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "lcd1602": {
+      "external": {
+        "asset": "book-1314",
+        "kind": "photo",
+        "page": 194,
+        "note": {
+          "ru": "Символьный LCD 16×2.",
+          "he": "צג תווים LCD‏ 16×2.",
+          "en": "16×2 character LCD."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1315",
+        "kind": "construction",
+        "page": 194,
+        "note": {
+          "ru": "Увеличенная матрица точек знакоместа; не разрез жидкокристаллических слоёв.",
+          "he": "מטריצת נקודות מוגדלת של תו; לא חתך שכבות הגביש הנוזלי.",
+          "en": "Enlarged character dot matrix; not a liquid-crystal layer cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "lcd-i2c": {
+      "external": {
+        "asset": "book-1336",
+        "kind": "photo",
+        "page": 199,
+        "note": {
+          "ru": "Символьный LCD, используемый с адаптером I²C.",
+          "he": "צג תווים המשמש עם מתאם I²C.",
+          "en": "Character LCD used with an I²C adapter."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1340",
+        "kind": "construction",
+        "page": 200,
+        "note": {
+          "ru": "Обратная сторона I²C-адаптера с PCF8574 и регулировкой контраста.",
+          "he": "הצד האחורי של מתאם I²C עם PCF8574 וכוונון ניגודיות.",
+          "en": "I²C backpack reverse side with PCF8574 and contrast adjustment."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "seven-segment": {
+      "external": {
+        "asset": "book-1355",
+        "kind": "photo",
+        "page": 203,
+        "note": {
+          "ru": "Семисегментный индикатор на макетной плате.",
+          "he": "תצוגת שבעה מקטעים על לוח ניסוי.",
+          "en": "Seven-segment display on a breadboard."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1356",
+        "kind": "circuit",
+        "page": 203,
+        "note": {
+          "ru": "Расположение сегментов и внутренняя схема светодиодов.",
+          "he": "סידור המקטעים והחיבורים הפנימיים של הנוריות.",
+          "en": "Segment layout and internal LED wiring."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "three-digit": {
+      "external": {
+        "asset": "manufacturer-three-digit.png",
+        "kind": "package",
+        "page": null,
+        "note": {
+          "ru": "Трёхразрядный индикатор семейства BX56-11 из каталога Kingbright.",
+          "he": "תצוגה בת שלוש ספרות ממשפחת BX56-11 מתוך קטלוג Kingbright.",
+          "en": "BX56-11 family three-digit display from the Kingbright catalogue."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=BC56-11SURKWA"
+      },
+      "internal": {
+        "asset": "book-1372",
+        "kind": "circuit",
+        "page": 206,
+        "note": {
+          "ru": "Электрическая схема трёх разрядов с общими линиями сегментов.",
+          "he": "סכמה של שלוש ספרות עם קווי מקטעים משותפים.",
+          "en": "Three-digit circuit with shared segment lines."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "tm1637": {
+      "external": {
+        "asset": "book-1376",
+        "kind": "photo",
+        "page": 207,
+        "note": {
+          "ru": "Четырёхразрядный модуль TM1637.",
+          "he": "מודול TM1637 בעל ארבע ספרות.",
+          "en": "Four-digit TM1637 module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1377",
+        "kind": "construction",
+        "page": 207,
+        "note": {
+          "ru": "Передняя и задняя стороны модуля с микросхемой TM1637.",
+          "he": "הצד הקדמי והאחורי של המודול עם שבב TM1637.",
+          "en": "Front and rear module views showing the TM1637 chip."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "nokia5110": {
+      "external": {
+        "asset": "book-1386",
+        "kind": "photo",
+        "page": 209,
+        "note": {
+          "ru": "Графический LCD-модуль Nokia 5110.",
+          "he": "מודול LCD גרפי Nokia 5110.",
+          "en": "Nokia 5110 graphic LCD module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1390",
+        "kind": "block",
+        "page": 210,
+        "note": {
+          "ru": "Организация пикселей по банкам и столбцам; не физический разрез дисплея.",
+          "he": "ארגון הפיקסלים בבנקים ובעמודות; לא חתך פיזי של הצג.",
+          "en": "Pixel organization in banks and columns; not a physical display cutaway."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "oled": {
+      "external": {
+        "asset": "book-1399",
+        "kind": "photo",
+        "page": 212,
+        "note": {
+          "ru": "Два варианта графического OLED-модуля.",
+          "he": "שתי גרסאות של מודול OLED גרפי.",
+          "en": "Two graphic OLED module variants."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1403",
+        "kind": "block",
+        "page": 213,
+        "note": {
+          "ru": "Адресация пикселей страницами и столбцами; не структура органических слоёв.",
+          "he": "מיעון פיקסלים לפי עמודים וטורים; לא מבנה השכבות האורגניות.",
+          "en": "Pixel addressing by pages and columns; not the organic layer structure."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "dot-matrix": {
+      "external": {
+        "asset": "book-1462",
+        "kind": "photo",
+        "page": 225,
+        "note": {
+          "ru": "Внешний вид светодиодной матрицы 8×8.",
+          "he": "מראה חיצוני של מטריצת נוריות 8×8.",
+          "en": "Exterior of an 8×8 LED matrix."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1450",
+        "kind": "circuit",
+        "page": 223,
+        "note": {
+          "ru": "Внутренние соединения строк и столбцов светодиодов.",
+          "he": "החיבורים הפנימיים של שורות ועמודות הנוריות.",
+          "en": "Internal LED row and column connections."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "max7219": {
+      "external": {
+        "asset": "book-1460",
+        "kind": "photo",
+        "page": 225,
+        "note": {
+          "ru": "Несколько светодиодных матриц с драйверами MAX7219.",
+          "he": "מספר מטריצות נוריות עם דרייברים MAX7219.",
+          "en": "Multiple LED matrices with MAX7219 drivers."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1471",
+        "kind": "construction",
+        "page": 227,
+        "note": {
+          "ru": "Обратная сторона модуля с драйвером MAX7219.",
+          "he": "הצד האחורי של המודול עם דרייבר MAX7219.",
+          "en": "Module rear side showing the MAX7219 driver."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "ws2812b": {
+      "external": {
+        "asset": "book-1485",
+        "kind": "photo",
+        "page": 230,
+        "note": {
+          "ru": "Фотография адресуемой светодиодной ленты.",
+          "he": "צילום של רצועת נוריות כתובתיות.",
+          "en": "Photograph of an addressable LED strip."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1486",
+        "kind": "construction",
+        "page": 230,
+        "note": {
+          "ru": "Увеличенное устройство WS2812B с тремя кристаллами LED и контроллером.",
+          "he": "מבנה מוגדל של WS2812B עם שלושה שבבי LED ובקר.",
+          "en": "Enlarged WS2812B construction with three LED dies and a controller."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "dc-motor": {
+      "external": {
+        "asset": "manufacturer-dc-motor.jpg",
+        "kind": "photo",
+        "page": null,
+        "note": {
+          "ru": "Настоящий щёточный двигатель типоразмера 130; фотография Pololu.",
+          "he": "מנוע DC אמיתי בגודל 130; צילום Pololu.",
+          "en": "Actual 130-size brushed DC motor, photographed by Pololu."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.pololu.com/product/1117"
+      },
+      "internal": {
+        "asset": "book-1512",
+        "kind": "cutaway",
+        "page": 236,
+        "note": {
+          "ru": "Разрез коллекторного двигателя: ротор, щётки и постоянные магниты.",
+          "he": "חתך מנוע עם מברשות: רוטור, מברשות ומגנטים קבועים.",
+          "en": "Brushed-motor cutaway: rotor, brushes and permanent magnets."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "servo": {
+      "external": {
+        "asset": "book-1525",
+        "kind": "photo",
+        "page": 239,
+        "note": {
+          "ru": "Фотография сервопривода SG90 из книги; это не MG90S.",
+          "he": "צילום סרוו SG90 מהספר; זה אינו MG90S.",
+          "en": "Book photograph of an SG90 servo; this is not an MG90S."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1526",
+        "kind": "cutaway",
+        "page": 239,
+        "note": {
+          "ru": "Разрез позиционного сервопривода и блок-схема обратной связи.",
+          "he": "חתך של סרוו מיקום ותרשים בלוקים של המשוב.",
+          "en": "Positional-servo cutaway and feedback block diagram."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "stepper": {
+      "external": {
+        "asset": "book-1545",
+        "kind": "photo",
+        "page": 243,
+        "note": {
+          "ru": "Две стороны шагового двигателя 28BYJ-48.",
+          "he": "שני הצדדים של מנוע הצעד 28BYJ-48.",
+          "en": "Two sides of a 28BYJ-48 stepper motor."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1540",
+        "kind": "cutaway",
+        "page": 242,
+        "note": {
+          "ru": "Разрез 28BYJ-48: ротор, обмотки и редуктор.",
+          "he": "חתך 28BYJ-48: רוטור, סלילים ותמסורת.",
+          "en": "28BYJ-48 cutaway: rotor, coils and reduction gears."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "uln2003": {
+      "external": {
+        "asset": "book-1586",
+        "kind": "photo",
+        "page": 249,
+        "note": {
+          "ru": "Плата драйвера ULN2003 с разъёмом двигателя.",
+          "he": "לוח דרייבר ULN2003 עם מחבר מנוע.",
+          "en": "ULN2003 driver board with motor connector."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1594",
+        "kind": "circuit",
+        "page": 250,
+        "note": {
+          "ru": "Внутренняя схема ULN2003A и пример переключения нагрузки.",
+          "he": "הסכמה הפנימית של ULN2003A ודוגמת מיתוג עומס.",
+          "en": "ULN2003A internal circuit and load-switching example."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "l298n-dc": {
+      "external": {
+        "asset": "book-1598",
+        "kind": "photo",
+        "page": 251,
+        "note": {
+          "ru": "Модуль L298N с радиатором и клеммами.",
+          "he": "מודול L298N עם גוף קירור ומסופים.",
+          "en": "L298N module with heatsink and terminals."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1604",
+        "kind": "circuit",
+        "page": 252,
+        "note": {
+          "ru": "Принцип H-моста для изменения полярности двигателя.",
+          "he": "עקרון גשר H לשינוי קוטביות המנוע.",
+          "en": "H-bridge principle for changing motor polarity."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "l298n-stepper": {
+      "external": {
+        "asset": "book-1623",
+        "kind": "photo",
+        "page": 256,
+        "note": {
+          "ru": "Модуль L298N и биполярный шаговый двигатель.",
+          "he": "מודול L298N ומנוע צעד דו־קוטבי.",
+          "en": "L298N module and bipolar stepper motor."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1624",
+        "kind": "circuit",
+        "page": 256,
+        "note": {
+          "ru": "Четыре состояния двух H-мостов, управляющих обмотками.",
+          "he": "ארבעה מצבים של שני גשרי H המניעים את הסלילים.",
+          "en": "Four states of two H-bridges driving the windings."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "transistor": {
+      "external": {
+        "asset": "manufacturer-bc547-image.jpg",
+        "kind": "package",
+        "page": null,
+        "note": {
+          "ru": "Пример обычного NPN-транзистора: корпус BC547 из каталога KEC.",
+          "he": "דוגמה לטרנזיסטור NPN רגיל: מארז BC547 מתוך קטלוג KEC.",
+          "en": "Ordinary NPN transistor example: BC547 package from the KEC catalogue."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.keccorp.com/en/product/product_view.asp?idx=282"
+      },
+      "internal": {
+        "asset": "manufacturer-bjt-structure.png",
+        "kind": "diagram",
+        "page": null,
+        "note": {
+          "ru": "Символы и упрощённая структура NPN/PNP из документации Toshiba. Это схема принципа работы, не фотография кристалла BC547.",
+          "he": "סמלים ומבנה מפושט של NPN/PNP מתיעוד Toshiba. זהו תרשים של עקרון הפעולה, לא צילום שבב BC547.",
+          "en": "NPN/PNP symbols and simplified structure from Toshiba documentation; a principle diagram rather than a BC547 die photograph."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://toshiba.semicon-storage.com/us/semiconductor/knowledge/faq/mosfet_common/what-is-a-transistor.html"
+      }
+    },
+    "darlington": {
+      "external": {
+        "asset": "manufacturer-darlington-package.png",
+        "kind": "package",
+        "page": null,
+        "note": {
+          "ru": "Пример монолитного Дарлингтона KTD1414 в корпусе TO-220IS, каталог KEC. Схема ниже показывает общий принцип пары, не точную разводку этого прибора.",
+          "he": "דוגמה לדרלינגטון מונוליתי KTD1414 במארז TO-220IS, קטלוג KEC. הסכמה מציגה את עקרון הזוג, לא את הפריסה המדויקת של רכיב זה.",
+          "en": "Monolithic KTD1414 Darlington in TO-220IS, from KEC. The circuit shows the pair principle rather than this part’s exact layout."
+        },
+        "sourceType": "manufacturer",
+        "url": "https://www.keccorp.com/en/product/product_view.asp?idx=328"
+      },
+      "internal": {
+        "asset": "book-1642",
+        "kind": "circuit",
+        "page": 261,
+        "note": {
+          "ru": "Пара транзисторов BC548B и BC639 в схеме Дарлингтона.",
+          "he": "זוג טרנזיסטורים BC548B ו־BC639 בחיבור דרלינגטון.",
+          "en": "BC548B and BC639 transistor pair in a Darlington arrangement."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "relay": {
+      "external": {
+        "asset": "book-1649",
+        "kind": "photo",
+        "page": 262,
+        "note": {
+          "ru": "Двухканальный модуль электромеханических реле.",
+          "he": "מודול ממסרים אלקטרומכניים בעל שני ערוצים.",
+          "en": "Two-channel electromechanical relay module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1654",
+        "kind": "construction",
+        "page": 263,
+        "note": {
+          "ru": "Катушка, подвижный контакт и выводы COM/NC/NO.",
+          "he": "סליל, מגע נע וחיבורי COM/NC/NO.",
+          "en": "Coil, moving contact and COM/NC/NO terminals."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "isd1820": {
+      "external": {
+        "asset": "book-1667",
+        "kind": "photo",
+        "page": 266,
+        "note": {
+          "ru": "Модуль записи и воспроизведения ISD1820.",
+          "he": "מודול הקלטה וניגון ISD1820.",
+          "en": "ISD1820 record/playback module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1673",
+        "kind": "circuit",
+        "page": 267,
+        "note": {
+          "ru": "Схема включения ISD1820 с микрофоном, кнопками и динамиком.",
+          "he": "סכמת חיבור ISD1820 עם מיקרופון, לחצנים ורמקול.",
+          "en": "ISD1820 circuit with microphone, buttons and speaker."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "lm386": {
+      "external": {
+        "asset": "book-1677",
+        "kind": "photo",
+        "page": 268,
+        "note": {
+          "ru": "Модуль усилителя звука LM386.",
+          "he": "מודול מגבר שמע LM386.",
+          "en": "LM386 audio-amplifier module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1683",
+        "kind": "circuit",
+        "page": 269,
+        "note": {
+          "ru": "Схема усилителя на LM386 с регулировкой входного уровня.",
+          "he": "סכמת מגבר LM386 עם כוונון רמת הכניסה.",
+          "en": "LM386 amplifier circuit with input-level control."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    },
+    "isd1700": {
+      "external": {
+        "asset": "book-1687",
+        "kind": "photo",
+        "page": 270,
+        "note": {
+          "ru": "Модуль хранения голосовых сообщений ISD1700.",
+          "he": "מודול אחסון הודעות קוליות ISD1700.",
+          "en": "ISD1700 voice-message storage module."
+        },
+        "sourceType": "book",
+        "url": null
+      },
+      "internal": {
+        "asset": "book-1699",
+        "kind": "block",
+        "page": 272,
+        "note": {
+          "ru": "Внутренняя блок-схема ISD1700: память, звуковой тракт и SPI.",
+          "he": "תרשים בלוקים פנימי של ISD1700: זיכרון, מסלול שמע ו־SPI.",
+          "en": "ISD1700 internal block diagram: memory, audio chain and SPI."
+        },
+        "sourceType": "book",
+        "url": null
+      }
+    }
+  }
+}

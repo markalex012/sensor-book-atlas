@@ -6,9 +6,11 @@ Interactive electronics demonstrations based on **Sensor ProjectBook v2.0**.
 - Hebrew by default; Russian and English are available in the language menu.
 - Sensor responses, serial protocol timing, displays, motors and audio models.
 - Self-contained `index.html`: open it directly, or serve it with GitHub Pages.
-- Original illustrations with metallic, plastic and PCB materials.
+- Original device photographs and source diagrams, with two image views per topic.
+- Exterior photos or official package views; cutaways, construction, circuit and functional diagrams are identified separately.
+- Click an image to enlarge it. Original image labels are preserved; captions and controls are available in all three languages.
 
-Choose a category or search for a component, open its demonstration, then adjust the controls. Protocol demonstrations also support single stepping. The Run button starts a slowed teaching demonstration; reduced-motion preferences disable automatic playback.
+Choose a category or search for a component, open its demonstration, then adjust the controls. The photographs and source diagrams are static; controls change the teaching readouts and waveform rather than animating the photograph. Protocol demonstrations also support single stepping. The Run button starts a slowed teaching demonstration; reduced-motion preferences disable automatic playback.
 
 PDF page references follow the original 273-page book. The original book is **not included**. You may choose a local PDF through the book button; it stays in your browser and is never uploaded.
 
@@ -20,7 +22,9 @@ Publish the root of the `main` branch. No build step, API key or installation is
 
 ## Attribution
 
-Geometry was authored using [Anatomy](https://github.com/wheresryan22/anatomy), licensed under the MIT License. See `THIRD_PARTY_NOTICES.txt`. Book structure and topics are referenced; the original PDF and its illustrations are not redistributed.
+Original images are selected from the user-provided Sensor ProjectBook and official documentation from Texas Instruments, Pololu, Kingbright, KEC and Toshiba. Each view names its source; `ASSET_SOURCES.json` records all topic-to-image references. Manufacturer package images are labelled as package views, not claimed to be photographs. A functional diagram is not labelled as a physical cutaway.
+
+The full PDF is not redistributed. Selected source images retain their original labels and attribution. See `THIRD_PARTY_NOTICES.txt` for attribution and the Anatomy license used in the earlier version of this project. No generated device artwork remains in the published page.
 
 ## עברית
 
